@@ -1,0 +1,35 @@
+#: locale=en
+
+## Media
+
+### Floorplan
+
+### Image
+imlevel_967AFAE4_8F24_72EC_41C6_23B6BA14FB93.url = media/map_916F92F5_85A2_B10D_41D8_F74C274762B7_en_0.webp
+imlevel_967AFAE4_8F24_72EC_41D0_4EA963CDFBBF.url = media/map_916F92F5_85A2_B10D_41D8_F74C274762B7_en_1.webp
+imlevel_967ACAE4_8F24_72EC_41C9_4DA63F8C8D7A.url = media/map_916F92F5_85A2_B10D_41D8_F74C274762B7_en_2.webp
+imlevel_967ADAE4_8F24_72EC_41D5_E3DAD8CC18D6.url = media/map_916F92F5_85A2_B10D_41D8_F74C274762B7_en_3.webp
+
+### Title
+panorama_89B0998B_85A2_B305_41DA_6C2C6A73D2F2.label = Dam view
+map_916F92F5_85A2_B10D_41D8_F74C274762B7.label = Final mini map
+panorama_89B09172_85A2_9307_41C1_AE6DF3DBB4C1.label = Highway
+panorama_89B1AF72_85A3_6F07_41A8_7546881DEE7E.label = Mountain view
+panorama_89B1C7E9_85A3_7F05_41CF_0483A8C0BD7C.label = Mountain view 2
+panorama_89B0604F_85A2_911D_41C2_B559D18B80E2.label = Mountain view 3
+panorama_89B1F838_85A3_9103_41D1_66541636AF2A.label = Waterfall
+panorama_89B08A3A_85A2_F107_41D2_3939B202FD4B.label = Waterfall view 2
+panorama_89B058D0_85A2_9102_41AE_284A81857A6E.label = south east view
+panorama_89B353D6_85A2_B70E_41C2_39CAAF831F1B.label = south view 2
+
+## Skin
+
+### Image
+Image_9ECAA1DC_8F2D_AEDC_41D3_02068D13DFBA.url = skin/Image_9ECAA1DC_8F2D_AEDC_41D3_02068D13DFBA_en.png
+
+## Tour
+
+### Description
+
+### Title
+tour.name = Untitled 2
